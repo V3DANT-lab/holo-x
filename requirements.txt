@@ -1,0 +1,10 @@
+# HOLO-X dependencies
+# Tested with Python 3.10 - 3.11 on Linux.
+# MediaPipe ships pre-built CPU wheels; no GPU required.
+
+opencv-python>=4.8.0,<5.0.0
+mediapipe>=0.10.9,<0.11.0
+numpy>=1.24.0,<2.0.0
+
+# Optional but recommended for low-end machines:
+# opencv-python-headless is NOT used because we need cv2.imshow.

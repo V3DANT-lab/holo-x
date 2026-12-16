@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment / secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / runtime
+*.log
+nohup.out
+
+# IDE / editors
+.idea/
+.vscode/
+*.swp
+*~
+
+# Runtime screenshot output (not source)
+captures/
